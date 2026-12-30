@@ -1,0 +1,19 @@
+name: Controlla i lab
+on: [pull_request, workflow_dispatch]
+# Solo lettura: un pacchetto proposto da chiunque non può modificare nulla.
+permissions:
+  contents: read
+jobs:
+  controlla:
+    name: Controlla i lab
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scarica NetSketch
+        env:
+          URL: ${{ vars.NETSKETCH_URL }}
+        run: |
+          sudo apt-get update && sudo apt-get install -y libgtk-3-0 libxkbcommon0
+          curl -fsSL "$URL" | tar xz -C "$RUNNER_TEMP"
+      - run: ./controlla.sh "$RUNNER_TEMP/NetSketch-linux/netsketch"
