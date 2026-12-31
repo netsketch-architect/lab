@@ -6,7 +6,7 @@
   "versione": "1.0",
   "licenza": "CC BY-SA 4.0",
   "descrizione": "La richiesta d'esame e la rete da progettare, con verifica automatica.",
-  "netsketch": "2.51.0",
+  "netsketch": "2.53.0",
   "lab": [
     {
       "titolo": "Maturità 2024: la gestione dei grandi eventi, progetta da zero",
@@ -297,6 +297,75 @@
               "radius": 6.0,
               "shadow": true,
               "size": 13.0,
+              "strike": false,
+              "underline": false
+            }
+          },
+          {
+            "above": true,
+            "id": 14,
+            "kind": "Note",
+            "locked": false,
+            "p1": [
+              385.0,
+              325.0
+            ],
+            "p2": [
+              385.0,
+              325.0
+            ],
+            "points": [],
+            "rotation": 0.0,
+            "runs": [],
+            "shape": {
+              "arrow_end": false,
+              "arrow_start": false,
+              "dash": "Solid",
+              "fill": [
+                255,
+                255,
+                255,
+                255
+              ],
+              "radius": 0.0,
+              "stroke": [
+                0,
+                0,
+                0,
+                255
+              ],
+              "width": 2.0
+            },
+            "text": "| Esigenze | Dimensione Blocco | Prefix | Subnet | IP Rete | GW | LAST IP | Broadcast |\n|:---|:---|:---|:---|:---|:---|:---|:---|\n|  |  |  |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |",
+            "text_style": {
+              "align": "Left",
+              "background": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "bold": false,
+              "border": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "border_dash": "Solid",
+              "border_width": 0.0,
+              "color": [
+                0,
+                0,
+                0,
+                255
+              ],
+              "font": "Sans (predefinito)",
+              "italic": false,
+              "padding": 6.0,
+              "radius": 0.0,
+              "shadow": false,
+              "size": 12.0,
               "strike": false,
               "underline": false
             }
@@ -2108,18 +2177,18 @@
               "ldp_id": "",
               "lldp_run": false,
               "log_buffer": [
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to down",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to down",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/2, changed state to down",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/2/0, changed state to down",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/3/0, changed state to up",
-                "*Dec 30 19:59:44: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/3/0, changed state to up",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console"
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to down",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to down",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/2, changed state to down",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/2/0, changed state to down",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/3/0, changed state to up",
+                "*Dec 31 00:13:16: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/3/0, changed state to up",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console"
               ],
               "logging_hosts": [],
               "modified": true,
@@ -2877,18 +2946,18 @@
               "ldp_id": "",
               "lldp_run": false,
               "log_buffer": [
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to down",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to down",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/2, changed state to down",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/2/0, changed state to down",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/3/0, changed state to up",
-                "*Dec 30 19:59:44: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/3/0, changed state to up",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console"
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to down",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to down",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/2, changed state to down",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/2/0, changed state to down",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/3/0, changed state to up",
+                "*Dec 31 00:13:16: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/3/0, changed state to up",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console"
               ],
               "logging_hosts": [],
               "modified": true,
@@ -4377,7 +4446,7 @@
               ]
             }
           ],
-          "consegna": "Esame di Stato: 2024, sessione suppletiva.\n\nUna città turistica vuole evitare la folla nei punti critici durante i grandi eventi. I totem vendono i biglietti; telecamere, semafori, barriere e pannelli sono sparsi in città e si comandano dalla sede operativa. Il personale sul posto controlla i biglietti con un dispositivo mobile. Il servizio non deve interrompersi.\n\nLa richiesta completa si apre dalla scheda Studio.\n\n1. Scrivi le ipotesi: sedi, persone, dispositivi, servizi, livello di continuità.\n2. Disegna l'architettura e il piano di indirizzamento (pulsante con la griglia, nella barra a destra).\n3. Colloca i servizi e motiva ogni posizione.\n4. Proteggi la rete: chi può parlare con chi, e che cosa va cifrato.\n5. Assegna le etichette ai dispositivi (pannello del dispositivo, voce Etichetta) e premi Verifica.\n\nIl sito pubblico deve rispondere su 203.0.113.10; il nome interno da risolvere è biglietti.eventi.local.\nIndirizzi assegnati dal provider:\n- ISP-FIBRA G0/0: sede centrale, 203.0.113.1/30, gateway .2, più il blocco 203.0.113.8/29\n- ISP-FIBRA G0/1: sede 1 (ZONA1), 198.51.100.2/30, gateway .1\n- ISP-FIBRA G0/2: sede 2 (ZONA2), 198.51.100.6/30, gateway .5\n- ISP-FIBRA G0/2/0: sede 3 (LUOGO), 198.51.100.10/30, gateway .9\n- ISP-5G G0/0: sede centrale, 198.51.100.66/30, gateway .65\n- ISP-5G G0/1: sede 1 (ZONA1), 198.51.100.70/30, gateway .69\n- ISP-5G G0/2: sede 2 (ZONA2), 198.51.100.74/30, gateway .73\n- ISP-5G G0/2/0: sede 3 (LUOGO), 198.51.100.78/30, gateway .77",
+          "consegna": "Esame di Stato: 2024, sessione suppletiva.\n\nUna città turistica vuole evitare la folla nei punti critici durante i grandi eventi. I totem vendono i biglietti; telecamere, semafori, barriere e pannelli sono sparsi in città e si comandano dalla sede operativa. Il personale sul posto controlla i biglietti con un dispositivo mobile. Il servizio non deve interrompersi.\n\nLa richiesta completa è nella scheda Traccia.\n\n1. Scrivi le ipotesi nella scheda Ipotesi e piano: sedi, persone, dispositivi, servizi, livello di continuità.\n2. Compila il piano di indirizzamento: la tabella vuota è già sul foglio. Poi disegna l'architettura.\n3. Colloca i servizi e motiva ogni posizione.\n4. Proteggi la rete: chi può parlare con chi, e che cosa va cifrato.\n5. Assegna le etichette ai dispositivi (pannello del dispositivo, voce Etichetta) e premi Verifica.\n\nIl sito pubblico deve rispondere su 203.0.113.10; il nome interno da risolvere è biglietti.eventi.local.\nIndirizzi assegnati dal provider:\n- ISP-FIBRA G0/0: sede centrale, 203.0.113.1/30, gateway .2, più il blocco 203.0.113.8/29\n- ISP-FIBRA G0/1: sede 1 (ZONA1), 198.51.100.2/30, gateway .1\n- ISP-FIBRA G0/2: sede 2 (ZONA2), 198.51.100.6/30, gateway .5\n- ISP-FIBRA G0/2/0: sede 3 (LUOGO), 198.51.100.10/30, gateway .9\n- ISP-5G G0/0: sede centrale, 198.51.100.66/30, gateway .65\n- ISP-5G G0/1: sede 1 (ZONA1), 198.51.100.70/30, gateway .69\n- ISP-5G G0/2: sede 2 (ZONA2), 198.51.100.74/30, gateway .73\n- ISP-5G G0/2/0: sede 3 (LUOGO), 198.51.100.78/30, gateway .77",
           "documenti": [
             [
               "Richiesta 2024: la gestione dei grandi eventi",
@@ -4538,7 +4607,7 @@
           "studio": [
             {
               "approfondimenti": [
-                "La richiesta completa si apre con il pulsante qui sopra",
+                "La richiesta completa è nella scheda Traccia",
                 "Le regole servono anche a dire di no: prova sempre pure ciò che deve essere vietato",
                 "Ogni scelta ha un limite: scriverlo nella relazione mostra che l'hai capita"
               ],
@@ -4606,7 +4675,7 @@
             "id": 9
           }
         ],
-        "next_id": 13,
+        "next_id": 14,
         "strict_cabling": false
       }
     }

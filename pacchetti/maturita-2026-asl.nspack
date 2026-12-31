@@ -6,7 +6,7 @@
   "versione": "1.0",
   "licenza": "CC BY-SA 4.0",
   "descrizione": "La richiesta d'esame e la rete da progettare, con verifica automatica.",
-  "netsketch": "2.51.0",
+  "netsketch": "2.53.0",
   "lab": [
     {
       "titolo": "Maturità ASL: completa la rete della sede B",
@@ -474,12 +474,12 @@
               "ldp_id": "",
               "lldp_run": false,
               "log_buffer": [
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to down",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to down",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/2, changed state to down",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/2/0, changed state to up",
-                "*Dec 30 19:59:44: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/2/0, changed state to up",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console"
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to down",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to down",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/2, changed state to down",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/2/0, changed state to up",
+                "*Dec 31 00:13:16: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/2/0, changed state to up",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console"
               ],
               "logging_hosts": [],
               "modified": true,
@@ -3727,15 +3727,15 @@
               "ldp_id": "",
               "lldp_run": false,
               "log_buffer": [
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to up",
-                "*Dec 30 19:59:44: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0, changed state to up",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to up",
-                "*Dec 30 19:59:44: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/1, changed state to up",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %CRYPTO-6-ISAKMP_ON_OFF: ISAKMP is ON",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console"
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to up",
+                "*Dec 31 00:13:16: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0, changed state to up",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to up",
+                "*Dec 31 00:13:16: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/1, changed state to up",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %CRYPTO-6-ISAKMP_ON_OFF: ISAKMP is ON",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console"
               ],
               "logging_hosts": [],
               "modified": true,
@@ -10409,21 +10409,21 @@
               "ldp_id": "",
               "lldp_run": false,
               "log_buffer": [
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/1.50, changed state to up",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/1.60, changed state to up",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/1.80, changed state to up",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to up",
-                "*Dec 30 19:59:44: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/1, changed state to up",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to up",
-                "*Dec 30 19:59:44: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0, changed state to up",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %CRYPTO-6-ISAKMP_ON_OFF: ISAKMP is ON",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console"
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/1.50, changed state to up",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/1.60, changed state to up",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/1.80, changed state to up",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to up",
+                "*Dec 31 00:13:16: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/1, changed state to up",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to up",
+                "*Dec 31 00:13:16: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0, changed state to up",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %CRYPTO-6-ISAKMP_ON_OFF: ISAKMP is ON",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console"
               ],
               "logging_hosts": [],
               "modified": true,
@@ -11223,10 +11223,10 @@
               "ldp_id": "",
               "lldp_run": false,
               "log_buffer": [
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console"
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console"
               ],
               "logging_hosts": [],
               "modified": true,
@@ -14101,17 +14101,17 @@
               "ldp_id": "",
               "lldp_run": false,
               "log_buffer": [
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/1.50, changed state to up",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/1.60, changed state to up",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/1.80, changed state to up",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to up",
-                "*Dec 30 19:59:44: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/1, changed state to up",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to up",
-                "*Dec 30 19:59:44: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0, changed state to up",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console"
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/1.50, changed state to up",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/1.60, changed state to up",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/1.80, changed state to up",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to up",
+                "*Dec 31 00:13:16: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/1, changed state to up",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to up",
+                "*Dec 31 00:13:16: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0, changed state to up",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console"
               ],
               "logging_hosts": [],
               "modified": true,
@@ -14902,10 +14902,10 @@
               "ldp_id": "",
               "lldp_run": false,
               "log_buffer": [
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console"
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console"
               ],
               "logging_hosts": [],
               "modified": true,
@@ -18482,6 +18482,75 @@
               "strike": false,
               "underline": false
             }
+          },
+          {
+            "above": true,
+            "id": 12,
+            "kind": "Note",
+            "locked": false,
+            "p1": [
+              245.0,
+              325.0
+            ],
+            "p2": [
+              245.0,
+              325.0
+            ],
+            "points": [],
+            "rotation": 0.0,
+            "runs": [],
+            "shape": {
+              "arrow_end": false,
+              "arrow_start": false,
+              "dash": "Solid",
+              "fill": [
+                255,
+                255,
+                255,
+                255
+              ],
+              "radius": 0.0,
+              "stroke": [
+                0,
+                0,
+                0,
+                255
+              ],
+              "width": 2.0
+            },
+            "text": "| Esigenze | Dimensione Blocco | Prefix | Subnet | IP Rete | GW | LAST IP | Broadcast |\n|:---|:---|:---|:---|:---|:---|:---|:---|\n|  |  |  |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |",
+            "text_style": {
+              "align": "Left",
+              "background": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "bold": false,
+              "border": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "border_dash": "Solid",
+              "border_width": 0.0,
+              "color": [
+                0,
+                0,
+                0,
+                255
+              ],
+              "font": "Sans (predefinito)",
+              "italic": false,
+              "padding": 6.0,
+              "radius": 0.0,
+              "shadow": false,
+              "size": 12.0,
+              "strike": false,
+              "underline": false
+            }
           }
         ],
         "counters": {
@@ -18654,12 +18723,12 @@
               "ldp_id": "",
               "lldp_run": false,
               "log_buffer": [
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to down",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to down",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/2, changed state to down",
-                "*Dec 30 19:59:44: %LINK-5-CHANGED: Interface GigabitEthernet0/2/0, changed state to up",
-                "*Dec 30 19:59:44: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/2/0, changed state to up",
-                "*Dec 30 19:59:44: %SYS-5-CONFIG_I: Configured from console by console"
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to down",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to down",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/2, changed state to down",
+                "*Dec 31 00:13:16: %LINK-5-CHANGED: Interface GigabitEthernet0/2/0, changed state to up",
+                "*Dec 31 00:13:16: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/2/0, changed state to up",
+                "*Dec 31 00:13:16: %SYS-5-CONFIG_I: Configured from console by console"
               ],
               "logging_hosts": [],
               "modified": true,
@@ -21823,7 +21892,7 @@
             "id": 7
           }
         ],
-        "next_id": 11,
+        "next_id": 12,
         "strict_cabling": false
       }
     }
